@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival de Parintins - Boi-Bumbá</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #d70000, #0033cc);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 25px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #0033cc;
+            margin-bottom: 15px;
+            border-left: 6px solid #d70000;
+            padding-left: 10px;
+        }
+
+        .bois {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 280px;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .garantido {
+            background-color: #d70000;
+        }
+
+        .caprichoso {
+            background-color: #0033cc;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .destaque {
+            color: #d70000;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Festival de Parintins</h1>
+        <p>Conheça a magia do Boi-Bumbá na cidade de Parintins - AM</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#historia">História</a>
+        <a href="#bois">Os Bois</a>
+        <a href="#programacao">Programação</a>
+        <a href="#turismo">Turismo</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre o Festival</h2>
+        <p>
+            O Festival de Parintins é uma das maiores manifestações culturais do Brasil, realizado todos os anos na cidade de Parintins, no Amazonas.
+            O evento gira em torno da apresentação dos bois-bumbás <span class="destaque">Garantido</span> e <span class="destaque">Caprichoso</span>,
+            que disputam com muita música, dança, lendas amazônicas e grandes alegorias.
+        </p>
+    </section>
+
+    <section id="historia">
+        <h2>História</h2>
+        <p>
+            A festa do Boi-Bumbá em Parintins tem origem nas tradições populares brasileiras e se tornou um símbolo da cultura amazônica.
+            Ao longo dos anos, o festival cresceu e passou a atrair visitantes de várias partes do Brasil e do mundo.
+            Hoje, ele representa a força da identidade cultural do povo amazonense.
+        </p>
+    </section>
+
+    <section id="bois">
+        <h2>Os Bois Rivais</h2>
+
+        <div class="bois">
+            <div class="card garantido">
+                <h3>Boi Garantido</h3>
+                <p>
+                    Conhecido pela cor vermelha e pelo coração na testa, o Garantido é um dos bois mais tradicionais do festival.
+                    Sua torcida é apaixonada e marca presença com muita emoção nas apresentações.
+                </p>
+            </div>
+
+            <div class="card caprichoso">
+                <h3>Boi Caprichoso</h3>
+                <p>
+                    Representado pela cor azul e pela estrela na testa, o Caprichoso é conhecido por seus espetáculos grandiosos,
+                    criatividade e forte ligação com temas da cultura amazônica.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="programacao">
+        <h2>Programação</h2>
+        <p>O festival geralmente acontece no mês de junho, com apresentações no Bumbódromo.</p>
+        <ul>
+            <li>Abertura oficial do evento</li>
+            <li>Apresentações do Boi Garantido</li>
+            <li>Apresentações do Boi Caprichoso</li>
+            <li>Shows culturais e regionais</li>
+            <li>Encerramento e divulgação do campeão</li>
+        </ul>
+    </section>
+
+    <section id="turismo">
+        <h2>Turismo e Cultura</h2>
+        <p>
+            Além do festival, Parintins oferece uma rica experiência cultural, com culinária típica, artesanato regional,
+            música, danças e tradições amazônicas. O evento também movimenta a economia local, fortalecendo o turismo e gerando renda para a população.
+        </p>
+    </section>
+
+    <footer>
+        <p>Site informativo sobre o Festival de Parintins</p>
+        <p>&copy; 2026 - Desenvolvido para valorização da cultura amazônica</p>
+    </footer>
+
+</body>
+</html>
